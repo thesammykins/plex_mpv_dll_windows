@@ -1,0 +1,14 @@
+{
+  "PlexPath": "C:\\Program Files\\Plex\\Plex",
+  "BackupPath": null,
+  "DllFileName": "libmpv-2.dll",
+  "KeepBackups": 5,
+  "CheckForUpdates": true,
+  "Comments": {
+    "PlexPath": "Full path to your Plex installation directory. Default: C:\\Program Files\\Plex\\Plex",
+    "BackupPath": "Where to store backups. If null, uses 'backups' folder in script directory",
+    "DllFileName": "Name of the DLL file to update. Should be 'libmpv-2.dll' for modern Plex",
+    "KeepBackups": "Number of backup copies to retain. Older backups are automatically deleted",
+    "CheckForUpdates": "Whether to check if an update is needed before downloading"
+  }
+}

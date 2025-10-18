@@ -1,0 +1,21 @@
+# Backups
+backups/
+
+# Logs
+logs/
+*.log
+
+# Version tracking
+.last_update_version
+
+# Temp files
+temp/
+*.tmp
+
+# Downloaded archives
+*.7z
+*.zip
+
+# Windows specific
+Thumbs.db
+desktop.ini
